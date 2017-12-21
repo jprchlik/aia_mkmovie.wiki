@@ -11,6 +11,7 @@ _base=am.aia_mkmovie(st_time,en_time,193,cadence='12h',nproc=1,synoptic=False,do
 _base.run_all()_
 
 After running base.run_all() the python terminal will print the following:
+
 **Modifying file 20170831_0000_193/working/AIA_20170831_120004_0193.png**
 
 **Modifying file 20170831_0000_193/working/AIA_20170901_000004_0193.png**
