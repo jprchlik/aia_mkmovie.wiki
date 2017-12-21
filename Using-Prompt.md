@@ -12,4 +12,7 @@ Dynamic Region Selection example:
 
 Set Color and Image changing example (N.B. ran slow due to background model processing, usually more responsive):  
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Q4x-WwpFBfU/0.jpg)](https://www.youtube.com/watch?v=Q4x-WwpFBfU)  
-https://youtu.be/Q4x-WwpFBfU
+
+
+Example movie output:  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Ci8MgsmtpeI/0.jpg)](https://www.youtube.com/watch?v=Ci8MgsmtpeI)
