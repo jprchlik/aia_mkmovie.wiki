@@ -1,0 +1,1 @@
+Sometimes one is all you really need.
