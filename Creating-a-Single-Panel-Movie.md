@@ -27,4 +27,4 @@ After the program finishes creating the png files, the program runs ffmpeg on th
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/S7Y7QwLwNH8/0.jpg)](http://www.youtube.com/watch?v=S7Y7QwLwNH8  "Video Title")
 
 N.B.
-The archive is the local location of SDO/AIA fits files. Here I downloaded a set of fits files to 20170831_0000_st_time_171_193_304_131/raw/ (or [0:16].replace('/','').replace(':','').replace(' ','_')+'_171_193_304_131/raw/').
+The archive is the local location of SDO/AIA fits files. Here I downloaded a set of fits files to 20170831_0000_st_time_171_193_304_131/raw/ [or st_time[0:16].replace('/','').replace(':','').replace(' ','_')+'_171_193_304_131/raw/'].
