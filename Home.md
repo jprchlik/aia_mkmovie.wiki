@@ -1,1 +1,1 @@
-Welcome to the home for aia_mkmovie! aia_mkmovie is a python module for creating solar movies using SDO/AIA images.
+Welcome to the home for aia_mkmovie! aia_mkmovie is a python module for creating solar movies using SDO/AIA images, a common task. The three most common SDO/AIA movies I make are 3 color movies, 4 panel movies, and single panel movies. Therefore, aia_mkmovie performs all three without much fuss.
