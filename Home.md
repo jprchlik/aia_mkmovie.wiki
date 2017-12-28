@@ -1,1 +1,4 @@
 Welcome to the home for aia_mkmovie! aia_mkmovie is a python module for creating solar movies using SDO/AIA images, a common task. The three most common SDO/AIA movies I make are 3 color movies, 4 panel movies, and single panel movies. Therefore, aia_mkmovie performs all three without much fuss.
+
+After you install aia_mkmovie, as described on the [main GitHub page](https://github.com/jprchlik/aia_mkmovie), the next important step is [importing](https://github.com/jprchlik/aia_mkmovie/wiki/Importing-aia_mkmovie) the aia_mkmovie module. Once you are comfortable with importing, the remaining tutorials give you a quick introduction to the following movie creation examples:
+   1. [Creating a Single Panel Full Sun Movie](https://github.com/jprchlik/aia_mkmovie/wiki/Creating-a-Single-Panel-Full-Sun-Movie) shows you how to create a standard SDO/AIA time lapse movie in one wavelength.
