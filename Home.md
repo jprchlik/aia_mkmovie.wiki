@@ -5,3 +5,4 @@ After you install aia_mkmovie, as described on the [main GitHub page](https://gi
    2. [Creating a Single Panel Full Sun Movie with L1 Solar Wind Velocity, L1 Magnetic Field, and X ray Flux](https://github.com/jprchlik/aia_mkmovie/wiki/Creating-a-Single-Panel-Full-Sun-Movie-with-L1-Solar-Wind-Velocity,-L1-Magnetic-Field,-and-X-ray-Flux) shows how to make the same time lapse movie as in 1. with additional probes of L1 plasma parameters and GOES soft X-ray flux.
    3. [Using Prompt](https://github.com/jprchlik/aia_mkmovie/wiki/Using-Prompt) shows how you may dynamically set the color scale and image cutout location in aia_mkmovie.
    4. [Automatic Downloading](https://github.com/jprchlik/aia_mkmovie/wiki/Automatic-Downloading) gives an example of automatically downloading Level 1 SDO/AIA files from JSOC.
+   5. [Using Rotation](https://github.com/jprchlik/aia_mkmovie/wiki/Using-Rotation) gives an example output when you set solar rotation tracking.
