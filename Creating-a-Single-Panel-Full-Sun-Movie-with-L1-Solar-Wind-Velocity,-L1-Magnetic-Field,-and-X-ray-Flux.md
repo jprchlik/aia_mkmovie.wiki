@@ -4,6 +4,7 @@ The procedure is nearly the same as a [single frame full sun movie](https://gith
 import aia_mkmovie as am
 
 st_time = '2017/08/31 00:00:00'
+
 en_time = '2017/09/12 00:00:00'
 
 base = am.aia_mkmovie(st_time,en_time,193,cadence='12h',nproc=1,synoptic=False,download=False,prompt=False,rotation=False,local=True,goes=True,wind=True,
